@@ -1,3 +1,13 @@
+// Este archivo define la estructura visual que se comparte entre páginas
+// Por ejemplo:
+// 	Encabezado (Header)
+// 	Barra lateral (Sidebar)
+// 	Menú
+// 	Footer
+// 	Contenedores o estilos globales
+// 
+// Todo eso va dentro de layout.tsx y se muestra en todas las páginas de ese nivel hacia abajo.
+
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
